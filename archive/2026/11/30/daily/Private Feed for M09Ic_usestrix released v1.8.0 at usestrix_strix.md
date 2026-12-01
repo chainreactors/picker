@@ -1,0 +1,177 @@
+---
+title: usestrix released v1.8.0 at usestrix/strix
+url: https://github.com/usestrix/strix/releases/tag/v1.8.0
+source: Private Feed for M09Ic
+date: 2026-11-30
+fetch_date: 2026-12-01T18:15:25.322600
+---
+
+# usestrix released v1.8.0 at usestrix/strix
+
+[Skip to content](#start-of-content)
+
+## Navigation Menu
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2Fusestrix%2Fstrix%2Freleases%2Ftag%2Fv1.8.0)
+
+* Products
+
+  + Platform
+    - [![](https://github.githubassets.com/assets/platform-025c223913033b6d.webp)![](https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp)GitHubRepository hosting, code review, and collaboration](https://github.com/platform)
+    - [![](https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp)![](https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp)CopilotAI coding agent for tasks, projects, and automated work](https://github.com/features/copilot)
+  + Build & Ship
+    - [ActionsCI/CD and automation](https://github.com/features/actions)
+    - [Code QualityQuality analysis, fixes, and enforcement](https://github.com/features/code-quality)
+    - [CodespacesCloud development environments](https://github.com/features/codespaces)
+  + Secure
+    - [Code SecurityVulnerability detection and remediation](https://github.com/security/advanced-security/code-security)
+    - [Secret ProtectionSecret scanning and leak prevention](https://github.com/security/advanced-security/secret-protection)
+
+  [All Features](https://github.com/features)
+* Developers
+
+  + Learn
+    - [Documentation](https://docs.github.com/en)
+    - [Training](https://learn.github.com/skills)
+    - [Certifications](https://learn.github.com/credentials)
+  + Build
+    - [Build with Copilot](https://github.com/features/ai)
+    - [Customize Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-copilot-overview)
+    - [Integrations](https://github.com/marketplace)
+  + Explore
+    - [Trending repos](https://github.com/trending)
+    - [GitHub Sponsors](https://github.com/open-source/sponsors)
+    - [Developer articles](https://github.com/resources/articles)
+  + Changelog
+    - [![](https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp)![](https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp)ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.](https://github.blog/changelog/)
+* Businesses
+
+  + By Stage
+    - [Enterprises](https://github.com/enterprise)
+    - [Team](https://github.com/team)
+    - [Startups](https://github.com/enterprise/startups)
+    - [Nonprofits](https://github.com/solutions/industry/nonprofits)
+  + By Industry
+    - [Healthcare](https://github.com/solutions/industry/healthcare)
+    - [Financial services](https://github.com/solutions/industry/financial-services)
+    - [Manufacturing](https://github.com/solutions/industry/manufacturing)
+    - [Government](https://github.com/solutions/industry/government)
+    - [See all industries](https://github.com/solutions/industry)
+  + Evaluate GitHub
+    - [Why GitHub](https://github.com/why-github)
+    - [Customer Stories](https://github.com/customer-stories)
+    - [Business insights](https://github.com/solutions/executive-insights)
+    - [Trust Center](https://github.com/trust-center)
+  + Add-ons
+    - [GitHub Advanced SecurityEnterprise-grade code security](https://github.com/security/advanced-security)
+    - [Copilot for businessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+    - [Premium SupportEnterprise-grade 24/7 support](https://github.com/enterprise/premium-support)
+* Resources
+
+  + Learn & Connect
+    - [Documentation](https://docs.github.com/en)
+    - [Resource center](https://github.com/resources)
+    - [Blog](https://github.blog/)
+    - [Events & webinars](https://github.com/resources/events)
+    - [Community Forum](https://github.com/orgs/community/discussions)
+    - [Customer Stories](https://github.com/customer-stories)
+    - [Integrations](https://github.com/marketplace)
+  + Support
+    - [Customer support](https://help.github.com/)
+    - [Training](https://learn.github.com/skills)
+    - [GitHub Status](https://www.githubstatus.com/)
+  + Company
+    - [About](https://github.com/about)
+    - [Partners](https://github.com/partners)
+    - [Changelog](https://github.blog/changelog/)
+  + GitHub Universe
+    - [![](https://github.githubassets.com/assets/universe-9af583553ea01049.webp)![](https://github.githubassets.com/assets/universe-9af583553ea01049.webp)GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.](https://githubuniverse.com/)
+* [Pricing](https://github.com/pricing)
+
+Search`/`
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2Fusestrix%2Fstrix%2Freleases%2Ftag%2Fv1.8.0)
+
+[Sign up](/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E%2Freleases%2Fshow&source=header-repo&source_repo=usestrix%2Fstrix)
+
+Appearance settings
+
+You signed in with another tab or window. Reload to refresh your session.
+You signed out in another tab or window. Reload to refresh your session.
+You switched accounts on another tab or window. Reload to refresh your session.
+
+Dismiss alert
+
+{{ message }}
+
+1. [usestrix](/usestrix)
+2. [strix](/usestrix/strix)
+
+## Repository navigation
+
+* [Code](/usestrix/strix)
+* [Issues268 (268)](/usestrix/strix/issues)
+* [Pull requests418 (418)](/usestrix/strix/pulls)
+* [Actions](/usestrix/strix/actions)
+* [Projects](/usestrix/strix/projects)
+* [Security and quality](/usestrix/strix/security)
+* [Insights](/usestrix/strix/insights)
+
+More items
+
+1. [Releases](/usestrix/strix/releases)
+2. [v1.8.0](/usestrix/strix/releases/tag/v1.8.0)
+
+# v1.8.0
+
+[Latest](/usestrix/strix/releases/latest)
+
+[Latest](/usestrix/strix/releases/latest)
+
+Compare
+
+# Choose a tag to compare
+
+## Sorry, something went wrong.
+
+Filter
+
+Loading
+
+## Sorry, something went wrong.
+
+### Uh oh!
+
+There was an error while loading. Please reload this page.
+
+## No results found
+
+[View all tags](/usestrix/strix/tags)
+
+![@github-actions](https://avatars.githubusercontent.com/in/15368?s=40&v=4)
+[github-actions](/apps/github-actions)
+released this
+30 Nov 16:36
+
+·
+[1 commit](/usestrix/strix/compare/v1.8.0...main)
+to main
+since this release
+
+[v1.8.0](/usestrix/strix/tree/v1.8.0)
+
+[`eb4e683`](/usestrix/strix/commit/eb4e683eaa78e3f1d747b231a8253125f3c132a9)
+
+## What's Changed
+
+* fix(tui): allow a longer startup when launching through go run by [@aniyow07](https://github.com/aniyow07) in [#1647](https://github.com/usestrix/strix/pull/1647)
+* feat(skills): strengthen security impact-chain detection by [@theo-at-strix](https://github.com/theo-at-strix) in [#1739](https://github.com/usestrix/strix/pull/1739)
+* test(runner): give the mock settings a telemetry namespace by [@seanturner83](https://github.com/seanturner83) in [#1577](https://github.com/usestrix/strix/pull/1577)
+* fix(proxy): correct the HTTPQL syntax in the list\_requests tool description by [@0xallam](https://github.com/0xallam) in [#1747](https://github.com/usestrix/strix/pull/1747)
+* fix(mcp): return non-matching tools when the catalog fits the limit by [@bearsyankees](https://github.com/bearsyankees) in [#1764](https://github.com/usestrix/strix/pull/1764)
+* feat(threat-model): ask for a readable model with diagrams, tables and a final folded save by [@0xallam](https://github.com/0xallam) in [#1770](https://github.com/usestrix/strix/pull/1770)
+* Fix/springboot skill opengrep by [@bearsyankees](https://github.com/bearsyankees) in [#1778](https://github.com/usestrix/strix/pull/1778)
+* Remove retired scan tier option from cloud CLI by [@bearsyankees](https://github.com/bearsyankees) in [#1781](https://github.com/usestrix/strix/pull/1781)
+* Add --skills-dir, --skills and --methodology to the CLI by [@bearsyankees](https://github.com/bearsyankees) in [#1779](https://github.com/usestrix/strix/pull/1779)
+* feat(agents): embedders pick each agent's tools and sub-agent finish tools by [@ian-at-strix](https://github.com/ian-at-strix) in [#1787](https://github.com/usestrix/strix/pull/1787)
+* Remove --methodology; a reusabl...
