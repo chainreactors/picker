@@ -1,0 +1,170 @@
+---
+title: Following the Breadcrumbs: Shedding a Bright Light on an Underground Ransomware Organization
+url: https://flare.io/learn/resources/blog/following-breadcrumbs-underground-ransomware-organization
+source: Over Security
+date: 2026-12-10
+fetch_date: 2026-12-11T17:21:01.632680
+---
+
+# Following the Breadcrumbs: Shedding a Bright Light on an Underground Ransomware Organization
+
+[Skip to main content](#brx-content)
+[Skip to footer](#brx-footer)
+Opens in a new tab
+
+How Do Threat Actors Leverage AI-Powered Pentesting Tools?
+
+[Read the Deep Dive](https://flare.io/learn/resources/blog/ai-powered-pentesting-tools)
+
+How Do Threat Actors Leverage AI-Powered Pentesting Tools?[Read the Deep Dive](https://flare.io/learn/resources/blog/ai-powered-pentesting-tools)
+
+* Platform
+
+  + What is Flare
+
+    - [Cyber Threat Intelligence](https://flare.io/cyber-threat-intelligence-platform)
+    - [Identity Exposure Management](https://flare.io/identity-exposure-management)
+    - [Guided Demos](https://flare.io/guided-platform-tours)
+    - [Integrations](https://flare.io/partners/technology-partners)
+    - [Why Flare](https://flare.io/why-flare)
+  + Our Data
+
+    - [Data Collection](https://flare.io/data-collection)
+    - [Data PRISM](https://flare.io/flare-data-explorer)
+    - [Trust and Safety](https://flare.io/trust)
+    - [Flare Status](https://status.flare.io/)
+    - [Live Collection Numbers](https://flare.io/live-collection-numbers)
+  + Business Impact
+
+    - [ROI Calculator](https://flare.io/roi-calculator)
+    - [IEM ROI Calculator](https://flare.io/identity-exposure-management-roi-calculator)
+  + Featured card
+
+    [Rated 4.9 out of 5“Flare enables us to react quickly when threats are publicized. It helps us protect our brand and financial resources from data breaches.”CISO in a Major North American BankSuccess Stories](/solutions/customer-success-stories/)
+* Solutions
+
+  + By Use Case
+
+    - [Prevent Enterprise Account Takeover](https://flare.io/prevent-enterprise-account-takeovers)
+    - [Prevent Customer Account Takeover](https://flare.io/prevent-customer-account-takeover)
+    - [Dark Web Fraud and Abuse Monitoring](https://flare.io/dark-web-monitoring)
+    - [Investigations and Reporting](https://flare.io/cybercrime-investigations-reporting)
+    - [Executive and VIP Protection](https://flare.io/executive-vip-monitoring)
+    - [Lookalike Domain Monitoring](https://flare.io/lookalike-domain-monitoring)
+  + By Industry
+
+    - [Healthcare](https://flare.io/solutions/healthcare)
+    - [Finance, Banking, and Fintech](https://flare.io/solutions/industry/banking-and-financial-services)
+    - [Technology, Software, and SaaS](https://flare.io/solutions/industry/software-saas-and-technology)
+    - [Ecommerce, Retail, and Hospitality](https://flare.io/solutions/industry/ecommerce-retail-and-hospitality)
+    - [Government and Law Enforcement](https://flare.io/solutions/industry/government-and-law-enforcement)
+  + Featured card
+
+    [![](https://flare.io/wp-content/uploads/10-1-768x432.png)New research2026 State of Enterprise Infostealer Identity ExposureRead the report](https://flare.io/learn/resources/2026-enterprise-infostealer-identity-exposure)
+* [Research](https://flare.io/research-center)
+* Resources
+
+  + Flare Academy
+
+    - [Discord](https://flare.io/flare-academy/discord-community)
+    - [Training](https://flare.io/flare-academy/trainings)
+  + Intel Hub
+
+    - [Flare Research](https://flare.io/research-center)
+    - [Flare Blog](https://flare.io/learn/resources/blog)
+    - [Events](https://flare.io/events)
+  + Resource Library
+
+    - [Library](https://flare.io/library)
+    - [Success Stories](https://flare.io/library?format=success-story)
+  + Featured card
+
+    [![](https://flare.io/wp-content/uploads/u6757569854_dark_dreamy_photo_of_credit_card_and_computer._Su_0d9d30c6-661e-4507-94df-d2c35e978550_0-768x430.jpg)New researchCost of Convenience: Stolen Financial Services Credentials Up by 56% Across North AmericaRead more](https://flare.io/learn/resources/north-america-stolen-financial-services-credentials-stealer-logs)
+* Partners
+
+  + Partner Programs
+
+    - [Program Overview](https://flare.io/partner)
+    - [OEM Partners](https://flare.io/oem-partners)
+    - [MSSP](https://flare.io/mssp)
+    - [Reseller](https://flare.io/reseller)
+    - [GSI](https://flare.io/gsi-program)
+    - [ISAC](https://flare.io/isac)
+    - [Integrations](https://flare.io/partners/technology-partners)
+  + Featured card
+
+    [![](https://flare.io/wp-content/uploads/u6757569854_dark_dreamy_photo_of_a_digital_network_of_dots_Su_d65fe131-b705-4c92-aa67-4084f317b6d4_3-768x430.jpg)PressFlare Unveils Ignite Partner Program To Accelerate Growth for MSSPs and ResellersRead more](https://flare.io/company/press/flare-ignite-partner-program-mssps-resellers)
+* Company
+
+  + About
+
+    - [About Flare](https://flare.io/company)
+    - [News & Media](https://flare.io/learn/news)
+    - [Careers](https://flare.io/company/careers)
+    - [Contact](https://flare.io/contact)
+  + Featured card
+
+    [![](https://flare.io/wp-content/uploads/u6757569854_dark_dreamy_photo_of_credit_card_and_computer._Su_0d9d30c6-661e-4507-94df-d2c35e978550_2-768x430.jpg)PressFlare Research Finds Stolen Financial Services Credentials Jumped 56% Across North AmericaRead more](https://flare.io/company/press/flare-research-finds-stolen-financial-services-credentials-jumped-56-across-north-america)
+
+* Platform
+
+  + What is Flare
+
+    - [Cyber Threat Intelligence](https://flare.io/cyber-threat-intelligence-platform)
+    - [Identity Exposure Management](https://flare.io/identity-exposure-management)
+    - [Guided Demos](https://flare.io/guided-platform-tours)
+    - [Integrations](https://flare.io/partners/technology-partners)
+    - [Why Flare](https://flare.io/why-flare)
+  + Our Data
+
+    - [Data Collection](https://flare.io/data-collection)
+    - [Data PRISM](https://flare.io/flare-data-explorer)
+    - [Trust and Safety](https://flare.io/trust)
+    - [Flare Status](https://status.flare.io/)
+    - [Live Collection Numbers](https://flare.io/live-collection-numbers)
+  + Business Impact
+
+    - [ROI Calculator](https://flare.io/roi-calculator)
+    - [IEM ROI Calculator](https://flare.io/identity-exposure-management-roi-calculator)
+  + Featured card
+
+    [Rated 4.9 out of 5“Flare enables us to react quickly when threats are publicized. It helps us protect our brand and financial resources from data breaches.”CISO in a Major North American BankSuccess Stories](/solutions/customer-success-stories/)
+* Solutions
+
+  + By Use Case
+
+    - [Prevent Enterprise Account Takeover](https://flare.io/prevent-enterprise-account-takeovers)
+    - [Prevent Customer Account Takeover](https://flare.io/prevent-customer-account-takeover)
+    - [Dark Web Fraud and Abuse Monitoring](https://flare.io/dark-web-monitoring)
+    - [Investigations and Reporting](https://flare.io/cybercrime-investigations-reporting)
+    - [Executive and VIP Protection](https://flare.io/executive-vip-monitoring)
+    - [Lookalike Domain Monitoring](https://flare.io/lookalike-domain-monitoring)
+  + By Industry
+
+    - [Healthcare](https://flare.io/solutions/healthcare)
+    - [Finance, Banking, and Fintech](https://flare.io/solutions/industry/banking-and-financial-services)
+    - [Technology, Software, and SaaS](https://flare.io/solutions/industry/software-saas-and-technology)
+    - [Ecommerce, Retail, and Hospitality](https://flare.io/solutions/industry/ecommerce-retail-and-hospitality)
+    - [Government and Law Enforcement](https://flare.io/solutions/industry/government-and-law-enforcement)
+  + Featured card
+
+    [![](https://flare.io/wp-content/uploads/10-1-768x432.png)New research2026 State of Enterprise Infostealer Identity ExposureRead the report](https://flare.io/learn/resources/2026-enterprise-infostealer-identity-exposure)
+* [Research](https://flare.io/research-center)
+* Resources
+
+  + Flare Academy
+
+    - [Discord](https://flare.io/flare-academy/discord-community)
+    - [Training](https://flare.io/flare-academy/trainings)
+  + Intel Hub
+
+    - [Flare Research](https://flare.io/research-center)
+    - [Flare Blog](https://flare.io/learn/resources/blog)
+    - [Events](https://flare.io/events)
+  + Resource Library
+
+    - [Library](https://flare.io/library)
+    - [Success Stories](https://flare.io/library?format=success-story)
+  + Featured card
+
+    [![](https://flare...
